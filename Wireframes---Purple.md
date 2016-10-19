@@ -2,6 +2,7 @@ The plan is to allow the user to change the colours used in the app, by selectin
 
 Login:
 ![Login Page](https://cloud.githubusercontent.com/assets/14908103/19521627/2e992a6a-960c-11e6-8bcf-77760d3f4a0a.jpg)
+<img src="https://cloud.githubusercontent.com/assets/14908103/19521627/2e992a6a-960c-11e6-8bcf-77760d3f4a0a.jpg" width="100" height="100">
 
 Accounts:
 ![Accounts ](https://cloud.githubusercontent.com/assets/14908103/19521615/2e601e78-960c-11e6-91a3-2e8a5de92014.jpg)
